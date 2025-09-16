@@ -1,0 +1,31 @@
+#block1{
+    height:300px;
+    width:400px;
+    background-color: red;
+}
+
+#block2{
+    height: 300px;
+    width: 90px;
+    background-color:blue;
+    transform: translate(0px,-300px);
+}
+
+#block3{
+    height: 300px;
+    width: 90px;
+    background-color:green;
+    transform: translate(170px,-600px);
+}
+
+#block4{
+    height: 300px;
+    width: 90px;
+    background-color:white;
+    transform: translate(310px,-900px);
+}
+body{
+   background-color: chocolate;
+   width:600px;
+   height:600px;
+}

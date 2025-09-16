@@ -1,0 +1,18 @@
+
+#block1{
+    border: 10px solid red;
+    height:100px;
+    width:100px;
+    padding: 20px 20px;
+    background-color: aqua;
+}
+#block2{
+    border: 10px solid aqua;
+    height:100px;
+    width:100px;
+    padding: 20px 20px;
+    background-color: green;
+}
+#text1{
+    color:green;
+}
